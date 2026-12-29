@@ -23,6 +23,7 @@ ul,ol{margin:0;padding:0;list-style:none}
 .btn.on{background:var(--ink);color:#fff}.btn:hover{text-decoration:underline;text-underline-offset:4px}.row{display:flex;flex-wrap:wrap;gap:12px}
 .msg{min-height:1.75em;margin-top:10px;font-weight:600}
 :focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.ph{margin:22px 0 0}.ph img{display:block;width:100%;height:auto;border-radius:6px}.ph figcaption{margin-top:8px;font-size:.95rem;line-height:1.5}
 /* 연필 그림 */
 .dr{fill:none;stroke:#26222b;stroke-width:4;stroke-linecap:round;stroke-linejoin:round}.dr text{fill:#26222b;stroke:none;font:600 21px -apple-system,"Apple SD Gothic Neo","Noto Sans KR","Noto Sans CJK KR",sans-serif}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
@@ -118,6 +119,7 @@ nav{display:flex}nav a{padding:10px 9px;font-size:16px;text-decoration:none;whit
 <div><h2>They can write their names, and now they hope to read a book</h2>
 <p>Our literacy classes began about three years ago. There are three groups. One has already graduated. Another now brings together about 100 women, and the third a little over ten.</p>
 <p>The next step is the Bible. We are planning a reading challenge, so that women who have learned to read can open it for themselves.</p>
+<figure class="ph"><img src="photos/letters.jpg" width="1200" height="572" loading="lazy" alt="Women seen from behind, sitting side by side on wooden benches"><figcaption>Women learning side by side</figcaption></figure>
 <div class="pray"><b>Please pray</b>That the women will keep learning to the end, and read God’s Word with their own eyes</div></div>
 </div></section>
 
@@ -146,6 +148,7 @@ nav{display:flex}nav a{padding:10px 9px;font-size:16px;text-decoration:none;whit
 <div><h2>When one woman rises, a family changes</h2>
 <p>We stay beside women as they discover how precious they are and grow in faith.</p>
 <p>Our hope is that a change in one person will spread to her home, and from there to her village.</p>
+<figure class="ph"><img src="photos/women.jpg" width="1200" height="800" loading="lazy" alt="Eunhee speaking to a group of women seated in front of her"><figcaption>Eunhee talking with a group of women</figcaption></figure>
 <div class="pray"><b>Please pray</b>That women will know their worth before God, that reading and writing will let them teach their children at home, and that this joy will reach every family</div></div>
 </div></section>
 
@@ -161,6 +164,7 @@ nav{display:flex}nav a{padding:10px 9px;font-size:16px;text-decoration:none;whit
 <p>Andrew is a pharmacist from Northern Ireland. He studied theology so that he could serve the local church more deeply. Today he teaches Scripture and basic theology to pastors from Uganda and South Sudan.</p>
 <p>The South Sudanese pastors are getting ready to return one day and serve their own people. We dream of the day when Africa’s church serves Africa.</p>
 <p><b>One million Korean won trains three pastors for a year.</b></p>
+<figure class="ph"><img src="photos/pastors.jpg" width="915" height="610" loading="lazy" alt="Andrew teaching a group inside a church with a thatched roof"><figcaption>Andrew teaching under a thatched roof</figcaption></figure>
 <div class="pray"><b>Please pray</b>That pastors who have had little chance to study will stand firm on the Word and care well for their churches</div></div>
 </div></section>
 
@@ -189,17 +193,19 @@ nav{display:flex}nav a{padding:10px 9px;font-size:16px;text-decoration:none;whit
 </div></section>
 
 <style>
-#two .duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);margin-top:36px}#two h3{font-size:1.5rem;margin-bottom:10px}#two li{padding:12px 0;border-top:2px solid var(--rule)}#two li b{font-size:1.5rem;margin-right:.5em}
+#two .ph{max-width:760px;margin:32px auto 0;text-align:center}#two .fam{max-width:560px}#two .duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);margin-top:36px}#two h3{font-size:1.5rem;margin-bottom:10px}#two li{padding:12px 0;border-top:2px solid var(--rule)}#two li b{font-size:1.5rem;margin-right:.5em}
 #two .duo>div:last-child{text-align:left}#two .one{margin-top:8px}#two .one svg{width:100%;height:clamp(80px,12vw,130px)}#two .one p{margin:14px auto 0;text-align:center;font-size:1.35rem;line-height:1.6}
 @media(max-width:560px){#two .duo{gap:18px}#two li b{display:block;margin:0}}
 </style>
 <section id="two" class="band"><div class="in"><h2>A nurse from Korea and a pharmacist from Northern Ireland met in Uganda</h2>
+<figure class="ph"><img src="photos/couple.jpg" width="1200" height="800" loading="lazy" alt="Eunhee and Andrew smiling side by side on a boat"><figcaption>Eunhee and Andrew on a boat</figcaption></figure>
 <div class="duo">
 <div><h3>Eunhee Kim</h3><ul><li><b class="bt">1992</b>Called at the Mission Korea conference.</li><li><b class="bt">1993</b>Set out as a nurse missionary, sent by Jeju Youngnak Church.</li></ul></div>
 <div><h3>Andrew Moody</h3><ul><li><b class="bt">University</b>Dreamed of serving in Africa.</li><li><b class="bt">1995</b>Began mission work as a pharmacist.</li></ul></div>
 </div>
 <div class="one"><svg viewBox="0 0 1000 130" preserveAspectRatio="none" aria-hidden="true" fill="none" stroke-width="12" stroke-linecap="round"><path d="M200 6C200 90 500 40 500 124" stroke="#f27763" vector-effect="non-scaling-stroke"/><path d="M800 6C800 90 500 40 500 124" stroke="#1c6a4d" vector-effect="non-scaling-stroke"/></svg>
-<p class="bt">They met on the mission field and became a family, with their daughter, Joy.<br>They have served their neighbours for over thirty years.</p></div>
+<p class="bt">They met on the mission field and became a family, with their daughter, Joy.<br>They have served their neighbours for over thirty years.</p>
+<figure class="ph fam"><img src="photos/family.jpg" width="1047" height="1200" loading="lazy" alt="Eunhee, Andrew and their daughter Joy at the Uganda equator monument"><figcaption>At the equator in Uganda, with our daughter Joy</figcaption></figure></div>
 </div></section>
 
 <style>

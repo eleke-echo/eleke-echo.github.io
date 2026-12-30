@@ -29,23 +29,24 @@ ul,ol{margin:0;padding:0;list-style:none}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 @media print{header,.btn,.noprint{display:none!important}html{font-size:11pt}.band{padding:14px 0!important;break-inside:avoid}body *{color:#000!important}section{background:none!important}}
 </style>
+<link rel="stylesheet" href="more.css">
 </head>
 <body>
 
 <style>
 header{position:sticky;top:0;z-index:9;background:var(--ink);color:#fff}
-.bar{max-width:1240px;margin:auto;display:flex;align-items:center;gap:8px;min-height:62px;padding:8px max(2vw,16px)}
+.bar{max-width:1400px;margin:auto;display:flex;align-items:center;gap:8px;min-height:62px;padding:8px max(2vw,16px)}
 .bar>a{margin-right:auto;text-decoration:none;font-size:17px;white-space:nowrap}
 nav{display:flex}nav a{padding:10px 9px;font-size:16px;text-decoration:none;white-space:nowrap}nav a:hover{color:var(--yellow)}
 .bar button{min-height:44px;padding:0 11px;border:1px solid #fff8;border-radius:8px;background:none;color:inherit;font-family:inherit;font-weight:600;font-size:15px;line-height:1;cursor:pointer;white-space:nowrap}
 #big[aria-pressed=true]{background:var(--yellow);color:var(--ink)}#menu{display:none}header :focus-visible{outline-color:var(--yellow)}
-@media(max-width:1240px){#menu{display:block}nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--ink);padding:4px 16px 18px}nav.open{display:grid;grid-template-columns:1fr 1fr}nav a{padding:13px 4px;font-size:18px}}
+@media(max-width:1400px){#menu{display:block}nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--ink);padding:4px 16px 18px}nav.open{display:grid;grid-template-columns:1fr 1fr}nav a{padding:13px 4px;font-size:18px}}
 @media(max-width:400px){.bar{gap:6px}.bar button{padding:0 8px;font-size:14px}.bar>a{font-size:14px}}
 </style>
 <header><div class="bar">
 <a class="bt" href="#home">Eunhee &amp; Andrew</a>
 <nav id="nav" aria-label="Menu">
-<a href="#letters">Literacy</a><a href="#medical">Medical</a><a href="#women">Women</a><a href="#pastors">Pastors</a><a href="#school">School</a><a href="#refugee">Refugee pupils</a><a href="#two">Our story</a><a href="#prayer">Prayer</a>
+<a href="#letters">Literacy</a><a href="#medical">Medical</a><a href="#women">Women</a><a href="#pastors">Pastors</a><a href="#school">School</a><a href="#refugee">Refugee pupils</a><a href="#two">Our story</a><a href="board-en.html">News</a><a href="album-en.html">Photos</a><a href="#prayer">Prayer</a>
 </nav>
 <button id="big" type="button" aria-pressed="false">Larger</button>
 <button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
@@ -213,6 +214,11 @@ nav{display:flex}nav a{padding:10px 9px;font-size:16px;text-decoration:none;whit
 </style>
 <section id="word" class="band"><div class="in"><blockquote class="bt">Nevertheless I live; yet not I, but Christ liveth in me</blockquote><p>From Galatians 2:20</p></div></section>
 
+<section id="news" class="band"><div class="in duo2">
+<div><h2>Latest news</h2><div id="lastnews"></div><a class="btn on" href="board-en.html">See all news</a></div>
+<div><h2>Photo album</h2><div class="thumbs" id="lastphotos"></div><a class="btn on" href="album-en.html">See all photos</a></div>
+</div></section>
+
 <style>
 #prayer{background:var(--coral)}#prayer .in{display:grid;grid-template-columns:minmax(0,1fr);gap:32px}#prayer .top{grid-column:1/-1}#prayer .top p{margin-top:14px}
 #week{background:var(--paper);border-radius:6px;padding:8px clamp(16px,3vw,32px);box-shadow:0 10px 0 #26222b1f}#week li{display:grid;grid-template-columns:3.1em minmax(0,1fr);gap:12px;padding:14px 0;border-bottom:2px solid var(--rule);line-height:1.6}#week li:last-child{border:0}#week b{font-size:1.2rem;line-height:1.35}
@@ -267,5 +273,7 @@ $('cp').onclick=()=>copy(t('[김은희 · 안드류 선교사 일주일 기도]'
 big(!!had('big'));write();
 }
 </script>
+<script src="data.js"></script>
+<script src="more.js"></script>
 </body>
 </html>

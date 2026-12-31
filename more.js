@@ -22,6 +22,10 @@ if($('board')){
  const go=()=>{const d=location.hash&&$(decodeURIComponent(location.hash.slice(1)));if(d&&d.matches('.post')){d.open=true;d.scrollIntoView()}};
  addEventListener('hashchange',go);go();
 }
+// 사진첩 위의 영상
+if($('videos')&&window.VIDEOS){
+ $('videos').append(...VIDEOS.map(v=>el('figure',{},el('video',{src:`videos/${v.f}.mp4`,poster:`videos/${v.f}.jpg`,width:v.w,height:v.h,controls:true,playsInline:true,preload:'none',ariaLabel:v[L].title}),el('figcaption',{},el('b',{className:'bt',textContent:v[L].title}),el('span',{textContent:v[L].body})))));
+}
 // 사진첩
 if($('album')){
  const v=$('view'),im=v.querySelector('img');let k=0;

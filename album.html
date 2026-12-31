@@ -42,7 +42,7 @@ nav{display:flex}nav a{padding:10px 9px;font-size:16px;text-decoration:none;whit
 </style>
 <style>nav [aria-current]{color:var(--yellow);text-decoration:underline;text-underline-offset:6px}
 .head{background:var(--yellow);padding-block:clamp(36px,5vw,64px)}.head h1{font-size:clamp(2rem,5vw,3.2rem);margin-bottom:12px}.list{padding-block:clamp(28px,4vw,56px) clamp(56px,8vw,104px)}.list .in{max-width:1140px}</style>
-<link rel="stylesheet" href="more.css">
+<link rel="stylesheet" href="more.css?v=2">
 </head>
 <body>
 <header><div class="bar">
@@ -54,8 +54,8 @@ nav{display:flex}nav a{padding:10px 9px;font-size:16px;text-decoration:none;whit
 <button id="menu" type="button" aria-expanded="false" aria-controls="nav">메뉴</button>
 </div></header>
 <main>
-<section class="band head"><div class="in"><h1>사진으로 보는 우간다 북부</h1><p>사진을 누르시면 크게 보입니다.</p></div></section>
-<section class="band list"><div class="in"><div id="album" class="album"></div><noscript><p>이 페이지를 보시려면 브라우저의 자바스크립트를 켜 주세요.</p></noscript></div></section>
+<section class="band head"><div class="in"><h1>사진으로 보는 우간다 북부</h1><p>영상은 재생 단추를 눌러 보시고, 사진은 누르시면 크게 보입니다.</p></div></section>
+<section class="band list"><div class="in"><div id="videos" class="videos"></div><div id="album" class="album"></div><noscript><p>이 페이지를 보시려면 브라우저의 자바스크립트를 켜 주세요.</p></noscript></div></section>
 </main>
 <dialog id="view" aria-label="사진 크게 보기">
 <div class="top"><span id="num"></span><button type="button" id="x">닫기</button></div>
@@ -64,7 +64,7 @@ nav{display:flex}nav a{padding:10px 9px;font-size:16px;text-decoration:none;whit
 </dialog>
 <style>footer{background:var(--green);color:#fff}footer .in{display:flex;flex-wrap:wrap;gap:16px 48px;justify-content:space-between;align-items:end}footer .bt{font-size:clamp(1.4rem,3vw,2rem)}</style>
 <footer class="band" style="padding-block:48px"><div class="in"><p class="bt" style="margin:0">기도해 주셔서 고맙습니다.<br>김은희 · 안드류 무디 드림</p></div></footer>
-<script src="data.js"></script>
-<script src="more.js"></script>
+<script src="data.js?v=2"></script>
+<script src="more.js?v=2"></script>
 </body>
 </html>
